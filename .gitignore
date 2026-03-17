@@ -1,0 +1,65 @@
+# -----------------------------
+# Python Cache
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+
+# -----------------------------
+# Virtual Environment
+# -----------------------------
+venv/
+env/
+myenv/
+
+# -----------------------------
+# Machine Learning Models (LARGE FILES)
+# -----------------------------
+*.pkl
+*.pt
+*.h5
+*.joblib
+
+# Specifically your models
+label_encoders.pkl
+nlp_log_model.pkl
+risk_classifier.pkl
+risk_pipeline.pkl
+
+# -----------------------------
+# Model Directories
+# -----------------------------
+bert_model/
+
+# -----------------------------
+# Logs / Outputs
+# -----------------------------
+*.log
+runs/
+outputs/
+
+# -----------------------------
+# Dataset / Images (optional)
+# -----------------------------
+*.csv
+*.zip
+
+# Ignore image only if not required
+# Telecom.jpg
+
+# -----------------------------
+# IDE / Editor Files
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+
+# -----------------------------
+# OS Files
+# -----------------------------
+Thumbs.db
+.DS_Store
