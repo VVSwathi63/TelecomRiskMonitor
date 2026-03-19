@@ -36,7 +36,7 @@ to generate a unified risk assessment for telecom towers.
   - Displays overall risk level
   - Provides actionable insights
 
-- 🗄 **MongoDB Integration**
+-  **MongoDB Integration**
   - Stores tower ID, location, and logs
   - Maintains historical inspection data
 
